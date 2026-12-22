@@ -9,7 +9,7 @@ import web.service.CarService;
 
 
 @Controller
-public class CarController{
+public class CarController {
     private final CarService carService;
 
     public CarController(CarService carService) {
